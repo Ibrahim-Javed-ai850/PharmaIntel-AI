@@ -137,4 +137,9 @@ if __name__ == "__main__":
     username = os.getenv("APP_USERNAME")
     password = os.getenv("APP_PASSWORD")
     auth = (username, password) if username and password else None
-    demo.queue(default_concurrency_limit=2).launch(\n        server_name="0.0.0.0",\n        server_port=int(os.getenv("PORT", "7860")),\n        auth=auth,\n        show_error=False,\n    )
+    demo.queue(default_concurrency_limit=2).launch(
+        server_name="0.0.0.0",
+        server_port=int(os.getenv("PORT", "7860")),
+        auth=auth,
+        show_error=False,
+    )
