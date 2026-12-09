@@ -159,7 +159,7 @@ with gr.Blocks(title="PharmaIntel AI", css=CSS, theme=gr.themes.Soft()) as demo:
             process_button = gr.Button("Process PDF", variant="primary")
             status = gr.Markdown("Loading the fictional pharmaceutical quality-control report...")
             gr.Markdown(
-                "**Default demo:** Fictional quality-control report (not a real pharmaceutical record).\\n\\n"
+                "**Default demo:** Fictional quality-control report (not a real pharmaceutical record).\n\n"
                 "**Supported:** text/scanned PDFs · up to 15 MB / 35 pages.\n\n"
                 "**Privacy:** Do not upload confidential or sensitive documents to a public demo. "
                 "Retrieved excerpts are sent to Anthropic when you ask a question."
