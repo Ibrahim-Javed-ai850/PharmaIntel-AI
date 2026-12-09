@@ -86,7 +86,17 @@ python -m unittest discover -s tests
 
 These are **basic** text-processing tests. Full end-to-end integration has not been validated in a deployed environment yet; it requires installing dependencies, testing real text and scanned PDFs, and an Anthropic account with credits.
 
-## Deploy on Hugging Face Spaces
+## Deploy on Railway (Docker)
+
+1. Import this GitHub repository into a new Railway project.
+2. Railway will use the included `Dockerfile` and `railway.json`.
+3. Under service **Variables**, set `ANTHROPIC_API_KEY` as a private environment variable. Optionally set `APP_USERNAME` and `APP_PASSWORD` together to require login (recommended for API cost control).
+4. Generate a public domain in **Settings → Networking** and test a non-sensitive PDF.
+5. Verify deployment logs; the app listens on Railway's `PORT`.
+
+**Deployment has not yet been verified.** Remember that the API has usage costs and a public URL can consume your credits.
+
+## Alternative: Hugging Face Spaces
 
 1. Create a **Gradio Space** at [huggingface.co/new-space](https://huggingface.co/new-space).
 2. Copy this repository's application and dependency files to the Space.
