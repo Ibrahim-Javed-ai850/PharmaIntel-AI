@@ -99,7 +99,7 @@ def respond(message: str, history: list[dict] | None, document: DocumentIndex | 
         history.append({"role": "assistant", "content": "Please upload and process a PDF first."})
         return "", history
 
-    api_key = os.getenv("ANTHROPIC_API_KEY", "").strip()
+    api_key = "".join(os.getenv("ANTHROPIC_API_KEY", "").split())
     if not api_key:
         history.append({"role": "assistant", "content": "The server needs ANTHROPIC_API_KEY configured as a secret."})
         return "", history
